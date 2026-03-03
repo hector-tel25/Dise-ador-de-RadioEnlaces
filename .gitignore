@@ -1,0 +1,45 @@
+# Entornos virtuales
+
+venv/
+.env/
+.venv/
+
+# Archivos de Python
+
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+
+# Archivos de distribución
+
+build/
+dist/
+
+# Archivos de sistema
+
+.DS_Store
+Thumbs.db
+
+# Configuración IDE
+
+.vscode/
+.idea/
+
+# Logs
+
+*.log
+
+# Archivos temporales
+
+*.tmp
+
+# Archivos generados
+
+*.pdf
+
+# Matplotlib cache
+
+.matplotlib/
